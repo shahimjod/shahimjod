@@ -44,7 +44,7 @@ I'm **Mahammad Shahim Sheesh**, a **Software Developer at Teksilicon** (Bengalur
 
 <table align="center">
 <tr>
-<td width="120" align="center"><img src="art/logos/orbit-card.svg" width="96" alt="Orbit illustration"/></td>
+<td width="120" align="center"><img src="art/logos/orbit.svg" width="96" alt="Orbit logo"/></td>
 <td>
 
 **Orbit Business OS** · Teksilicon *(private company repository)*<br/>
